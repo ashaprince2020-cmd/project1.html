@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gopalapuram Village</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+
+            background-image: url("villagebg.jpeg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        header {
+            background-color: rgba(46, 139, 87, 0.9);
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #006400;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background-color: #3cb371;
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        section {
+            background-color: rgba(255, 255, 255, 0.85);
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            margin: 10px;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #2e8b57;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #3cb371;
+        }
+
+        footer {
+            background-color: #2e8b57;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+
+</head>
+
+<body onload="welcomeMessage()">
+
+    <header>
+        <h1>Welcome to Gopalapuram Village</h1>
+        <p>A Beautiful and Peaceful Village</p>
+    </header>
+
+    <nav>
+        <a href="webindex.html">Home</a>
+        <a href="about_village.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="location.html">Location</a>
+        <a href="webcontact.html">Contact</a>
+        <a href="populationchart.html">Population</a>
+        <a href="festival.html">Festivals</a>
+    </nav>
+
+    <section>
+
+        <h2>About Our Village</h2>
+
+        <p id="villageText">
+            Gopalapuram is a beautiful village surrounded by green fields and nature.
+            People in the village mainly depend on agriculture and live a peaceful life.
+        </p>
+
+        <img src="village.jpg" width="400"><br><br>
+
+        <button onclick="showMore()">Know More</button>
+
+    </section>
+
+    <section>
+
+        <h2>Village Highlights</h2>
+
+        <ul>
+            <li>Government School</li>
+            <li>Primary Health Center</li>
+            <li>Village Temple</li>
+            <li>Clean Drinking Water</li>
+            <li>Agriculture Fields</li>
+        </ul>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Gopalapuram Village Website</p>
+    </footer>
+
+
+    <script>
+
+        function welcomeMessage() {
+            alert("Welcome to Gopalapuram Village Website!");
+        }
+
+        function showMore() {
+            document.getElementById("villageText").innerHTML =
+                "Gopalapuram is a peaceful village surrounded by greenery and agriculture fields. Farmers grow crops like rice and vegetables. The village has a government school, temple, and health center. People live happily with nature.";
+        }
+
+    </script>
+
+</body>
+
+</html>
